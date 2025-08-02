@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exemplo de addEventListener</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Entendendo o addEventListener</h1>
+    <p>
+      O método <code>addEventListener()</code> permite adicionar eventos a elementos HTML, como cliques, movimentos do mouse, teclas pressionadas, etc.
+      Ele é muito útil porque separa o comportamento (JavaScript) da estrutura (HTML). Veja um exemplo prático abaixo:
+    </p>
+
+    <div class="buttons">
+      <button id="btnCor">Mudar Cor do Texto</button>
+      <button id="btnAlerta">Mostrar Alerta</button>
+      <button id="btnEsconder">Esconder Caixa</button>
+      <button id="btnMostrar">Mostrar Caixa</button>
+    </div>
+
+    <div id="caixaTexto" class="box">Este é um texto que será alterado ou escondido.</div>
+
+    <h2>Código JavaScript:</h2>
+    <pre><code>
+document.getElementById('btnCor').addEventListener('click', function() {
+  document.getElementById('caixaTexto').style.color = 'red';
+});
+
+document.getElementById('btnAlerta').addEventListener('click', function() {
+  alert('Você clicou no botão de alerta!');
+});
+
+document.getElementById('btnEsconder').addEventListener('click', function() {
+  document.getElementById('caixaTexto').style.display = 'none';
+});
+
+document.getElementById('btnMostrar').addEventListener('click', function() {
+  document.getElementById('caixaTexto').style.display = 'block';
+});
+    </code></pre>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
